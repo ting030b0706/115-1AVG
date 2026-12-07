@@ -47,38 +47,102 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - "\u534A\u8EAB"
+      - "\u963F\u5A77\u5410\u820C"
       - "\u963F\u5A77"
       - "\u958B\u5FC3"
       - 
       - 
       - 
       - 
-      - 1.9
+      - .3
       - 
-      - "\u534A\u8EAB.png"
+      - "\u963F\u5A77\u5410\u820C.PNG"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u6478\u982D"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 2
       debugIndex: 2
       strings:
-      - "\u534A\u8EAB2"
+      - "\u963F\u5A77\u601D\u8003"
       - "\u963F\u5A77"
-      - "\u958B\u5FC3"
+      - "\u601D\u8003"
       - 
       - 
       - 
       - 
-      - 1.9
+      - .3
       - 
-      - "\u534A\u8EAB2.png"
+      - "\u963F\u5A77\u601D\u8003.PNG"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u6478\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u963F\u5A77\u7787\u773C\u7B11"
+      - "\u963F\u5A77"
+      - "\u7787\u773C\u7B11"
+      - 
+      - 
+      - 
+      - 
+      - .3
+      - 
+      - "\u963F\u5A77\u7787\u773C\u7B11.PNG"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u6478\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - "\u963F\u5A77\u72E9\u7375"
+      - "\u963F\u5A77"
+      - "\u72E9\u7375"
+      - 
+      - 
+      - 
+      - 
+      - .3
+      - 
+      - "\u963F\u5A77\u72E9\u7375.PNG"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u6478\u982D"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Character
     type: 1
-    textLength: 198
+    textLength: 269
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
@@ -134,9 +198,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - Event01
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Event/\u5FC3\u81DF"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Texture
     type: 1
-    textLength: 137
+    textLength: 158
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
@@ -379,9 +458,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - bgm01
+      - bgm01
+      - Bgm
+      - bgm01.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 59
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:

@@ -45,12 +45,14 @@ MonoBehaviour:
       debugIndex: 2
       strings:
       - Character
-      - "\u534A\u8EAB"
+      - "\u963F\u5A77\u601D\u8003"
       - 
       - 
       - 
       - 
       - 
+      - 
+      - "\u53EF\u4EE5\u6559\u6211\u600E\u9EBC\u6210\u70BA\u4EBA\u985E\u55CE"
       - 
       - "\u53EF\u4EE5\u6559\u6211\u600E\u9EBC\u6210\u70BA\u4EBA\u985E\u55CE"
       isEmpty: 0
@@ -59,7 +61,7 @@ MonoBehaviour:
     - rowIndex: 3
       debugIndex: 3
       strings:
-      - CharacteroOff
+      - CharacterOff
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -82,7 +84,7 @@ MonoBehaviour:
       debugIndex: 8
       strings:
       - Character
-      - "\u534A\u8EAB2"
+      - "\u963F\u5A77\u72E9\u7375"
       - 
       - 
       - 
@@ -96,13 +98,232 @@ MonoBehaviour:
     - rowIndex: 7
       debugIndex: 9
       strings:
-      - CharacteroOff
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 10
+      strings:
+      - Bgm
+      - bgm01
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 9
+      debugIndex: 11
+      strings:
+      - Sprite
+      - Eventlmage
+      - Event01
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 10
+      debugIndex: 12
+      strings:
+      - WaitInput
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 11
+      debugIndex: 13
+      strings:
+      - SpriteOff
+      - Eventlmage
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 12
+      debugIndex: 14
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u7684\u5FC3\u5728\u70BA\u6211\u8DF3\u52D5\u5C0D\u55CE"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 13
+      debugIndex: 15
+      strings:
+      - 
+      - "\u963F\u5A77\u7787\u773C\u7B11"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 14
+      debugIndex: 16
+      strings:
+      - Selection
+      - '*StoryA'
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u60F3\u770B\u8457\u6211\u5403\u4E86\u5B83\u55CE"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 15
+      debugIndex: 17
+      strings:
+      - Selection
+      - '*StoryB'
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u60F3\u81EA\u5DF1\u5403\u4E86\u5B83\u55CE"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 16
+      debugIndex: 18
+      strings:
+      - '*StoryA'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 17
+      debugIndex: 19
+      strings:
+      - 
+      - "\u963F\u5A77\u7787\u773C\u7B11"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "(\u56BC\u56BC\u56BC)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 18
+      debugIndex: 20
+      strings:
+      - 
+      - "\u963F\u5A77\u72E9\u7375"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5F88\u7F8E\u5473\u5F88\u6EAB\u6696\u5462\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 19
+      debugIndex: 21
+      strings:
+      - Jump
+      - '*StoryEnd'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 20
+      debugIndex: 22
+      strings:
+      - '*StoryB'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 21
+      debugIndex: 23
+      strings:
+      - 
+      - "\u963F\u5A77\u601D\u8003"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u4E5F\u6703\u60F3\u5403\u9019\u500B\u5440"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 22
+      debugIndex: 24
+      strings:
+      - 
+      - "\u963F\u5A77\u7787\u773C\u7B11"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u90A3\u597D\u5427\u2026\u611B\u662F\u9700\u8981\u5206\u4EAB\u7684"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 23
+      debugIndex: 25
+      strings:
+      - Jump
+      - '*StoryEnd'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 24
+      debugIndex: 26
+      strings:
+      - '*StoryEnd'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 25
+      debugIndex: 27
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9694\u5929\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 26
+      debugIndex: 28
+      strings:
+      - 
+      - "\u963F\u5A77\u5410\u820C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u563B\u2026\u597D\u559C\u6B61\u4F60"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 27
+      debugIndex: 31
+      strings:
+      - EndScenario
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Start
     type: 1
-    textLength: 150
+    textLength: 409
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
     entityIndexTbl: 
@@ -139,38 +360,102 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - "\u534A\u8EAB"
+      - "\u963F\u5A77\u5410\u820C"
       - "\u963F\u5A77"
       - "\u958B\u5FC3"
       - 
       - 
       - 
       - 
-      - 1.9
+      - .3
       - 
-      - "\u534A\u8EAB.png"
+      - "\u963F\u5A77\u5410\u820C.PNG"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u6478\u982D"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 2
       debugIndex: 2
       strings:
-      - "\u534A\u8EAB2"
+      - "\u963F\u5A77\u601D\u8003"
       - "\u963F\u5A77"
-      - "\u958B\u5FC3"
+      - "\u601D\u8003"
       - 
       - 
       - 
       - 
-      - 1.9
+      - .3
       - 
-      - "\u534A\u8EAB2.png"
+      - "\u963F\u5A77\u601D\u8003.PNG"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u6478\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u963F\u5A77\u7787\u773C\u7B11"
+      - "\u963F\u5A77"
+      - "\u7787\u773C\u7B11"
+      - 
+      - 
+      - 
+      - 
+      - .3
+      - 
+      - "\u963F\u5A77\u7787\u773C\u7B11.PNG"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u6478\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - "\u963F\u5A77\u72E9\u7375"
+      - "\u963F\u5A77"
+      - "\u72E9\u7375"
+      - 
+      - 
+      - 
+      - 
+      - .3
+      - 
+      - "\u963F\u5A77\u72E9\u7375.PNG"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u6478\u982D"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Character
     type: 1
-    textLength: 198
+    textLength: 269
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
@@ -226,9 +511,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - Event01
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Event/\u5FC3\u81DF"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Texture
     type: 1
-    textLength: 137
+    textLength: 158
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
@@ -471,9 +771,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - bgm01
+      - bgm01
+      - Bgm
+      - bgm01.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 59
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
@@ -612,12 +922,14 @@ MonoBehaviour:
       debugIndex: 2
       strings:
       - Character
-      - "\u534A\u8EAB"
+      - "\u963F\u5A77\u601D\u8003"
       - 
       - 
       - 
       - 
       - 
+      - 
+      - "\u53EF\u4EE5\u6559\u6211\u600E\u9EBC\u6210\u70BA\u4EBA\u985E\u55CE"
       - 
       - "\u53EF\u4EE5\u6559\u6211\u600E\u9EBC\u6210\u70BA\u4EBA\u985E\u55CE"
       isEmpty: 0
@@ -626,7 +938,7 @@ MonoBehaviour:
     - rowIndex: 3
       debugIndex: 3
       strings:
-      - CharacteroOff
+      - CharacterOff
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -661,7 +973,7 @@ MonoBehaviour:
       debugIndex: 8
       strings:
       - Character
-      - "\u534A\u8EAB2"
+      - "\u963F\u5A77\u72E9\u7375"
       - 
       - 
       - 
@@ -675,12 +987,243 @@ MonoBehaviour:
     - rowIndex: 9
       debugIndex: 9
       strings:
-      - CharacteroOff
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 10
+      debugIndex: 10
+      strings:
+      - Bgm
+      - bgm01
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 11
+      debugIndex: 11
+      strings:
+      - Sprite
+      - Eventlmage
+      - Event01
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 12
+      debugIndex: 12
+      strings:
+      - WaitInput
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 13
+      debugIndex: 13
+      strings:
+      - SpriteOff
+      - Eventlmage
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 14
+      debugIndex: 14
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u7684\u5FC3\u5728\u70BA\u6211\u8DF3\u52D5\u5C0D\u55CE"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 15
+      debugIndex: 15
+      strings:
+      - 
+      - "\u963F\u5A77\u7787\u773C\u7B11"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 16
+      debugIndex: 16
+      strings:
+      - Selection
+      - '*StoryA'
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u60F3\u770B\u8457\u6211\u5403\u4E86\u5B83\u55CE"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 17
+      debugIndex: 17
+      strings:
+      - Selection
+      - '*StoryB'
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u60F3\u81EA\u5DF1\u5403\u4E86\u5B83\u55CE"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 18
+      debugIndex: 18
+      strings:
+      - '*StoryA'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 19
+      debugIndex: 19
+      strings:
+      - 
+      - "\u963F\u5A77\u7787\u773C\u7B11"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "(\u56BC\u56BC\u56BC)"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 20
+      debugIndex: 20
+      strings:
+      - 
+      - "\u963F\u5A77\u72E9\u7375"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5F88\u7F8E\u5473\u5F88\u6EAB\u6696\u5462\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 21
+      debugIndex: 21
+      strings:
+      - Jump
+      - '*StoryEnd'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 22
+      debugIndex: 22
+      strings:
+      - '*StoryB'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 23
+      debugIndex: 23
+      strings:
+      - 
+      - "\u963F\u5A77\u601D\u8003"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u4E5F\u6703\u60F3\u5403\u9019\u500B\u5440"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 24
+      debugIndex: 24
+      strings:
+      - 
+      - "\u963F\u5A77\u7787\u773C\u7B11"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u90A3\u597D\u5427\u2026\u611B\u662F\u9700\u8981\u5206\u4EAB\u7684"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 25
+      debugIndex: 25
+      strings:
+      - Jump
+      - '*StoryEnd'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 26
+      debugIndex: 26
+      strings:
+      - '*StoryEnd'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 27
+      debugIndex: 27
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9694\u5929\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 28
+      debugIndex: 28
+      strings:
+      - 
+      - "\u963F\u5A77\u5410\u820C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u563B\u2026\u597D\u559C\u6B61\u4F60"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 29
+      debugIndex: 29
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 30
+      debugIndex: 30
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 31
+      debugIndex: 31
+      strings:
+      - EndScenario
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Start
     type: 1
-    textLength: 150
+    textLength: 409
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
