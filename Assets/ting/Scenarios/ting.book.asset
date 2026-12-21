@@ -269,50 +269,68 @@ MonoBehaviour:
     - rowIndex: 23
       debugIndex: 24
       strings:
-      - BgEvent
-      - CG01
+      - Particle
+      - Particle System
+      - "\u53F2\u840A\u59C6"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 24
       debugIndex: 25
       strings:
-      - WaitInput
+      - BgEvent
+      - CG01
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 25
       debugIndex: 26
       strings:
-      - BgEventOff
+      - WaitInput
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 26
       debugIndex: 27
       strings:
+      - BgEventOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 27
+      debugIndex: 28
+      strings:
+      - ParticleOff
+      - Particle System
+      - StopEmitting
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 28
+      debugIndex: 29
+      strings:
       - Bg
       - "\u80CC\u666F2"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 27
-      debugIndex: 29
+    - rowIndex: 29
+      debugIndex: 31
       strings:
       - Jump
       - '*StoryEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 28
-      debugIndex: 30
+    - rowIndex: 30
+      debugIndex: 32
       strings:
       - '*StoryB'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 29
-      debugIndex: 31
+    - rowIndex: 31
+      debugIndex: 33
       strings:
       - 
       - "\u963F\u5A77\u601D\u8003"
@@ -326,8 +344,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 30
-      debugIndex: 32
+    - rowIndex: 32
+      debugIndex: 34
       strings:
       - 
       - "\u963F\u5A77\u7787\u773C\u7B11"
@@ -341,39 +359,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 31
-      debugIndex: 33
+    - rowIndex: 33
+      debugIndex: 35
       strings:
       - FadeOut
       - '#8F4586'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 32
-      debugIndex: 34
+    - rowIndex: 34
+      debugIndex: 36
       strings:
       - FadeIn
       - black
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 33
-      debugIndex: 35
+    - rowIndex: 35
+      debugIndex: 37
       strings:
       - Jump
       - '*StoryEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 34
-      debugIndex: 37
+    - rowIndex: 36
+      debugIndex: 39
       strings:
       - '*StoryEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 35
-      debugIndex: 38
+    - rowIndex: 37
+      debugIndex: 40
       strings:
       - 
       - 
@@ -387,8 +405,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 36
-      debugIndex: 39
+    - rowIndex: 38
+      debugIndex: 41
       strings:
       - 
       - "\u963F\u5A77\u5410\u820C"
@@ -402,8 +420,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 37
-      debugIndex: 42
+    - rowIndex: 39
+      debugIndex: 44
       strings:
       - EndScenario
       isEmpty: 0
@@ -411,7 +429,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Start
     type: 1
-    textLength: 679
+    textLength: 743
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
     entityIndexTbl: 
@@ -623,7 +641,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 
+      - .7
       - 
       - CG
       isEmpty: 0
@@ -631,7 +649,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Texture
     type: 1
-    textLength: 169
+    textLength: 171
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
@@ -643,9 +661,17 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u53F2\u840A\u59C6"
+      - Particle System
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Particle
     type: 1
-    textLength: 13
+    textLength: 31
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
@@ -1255,56 +1281,74 @@ MonoBehaviour:
     - rowIndex: 24
       debugIndex: 24
       strings:
-      - BgEvent
-      - CG01
+      - Particle
+      - Particle System
+      - "\u53F2\u840A\u59C6"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 25
       debugIndex: 25
       strings:
-      - WaitInput
+      - BgEvent
+      - CG01
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 26
       debugIndex: 26
       strings:
-      - BgEventOff
+      - WaitInput
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 27
       debugIndex: 27
       strings:
-      - Bg
-      - "\u80CC\u666F2"
+      - BgEventOff
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 28
       debugIndex: 28
-      strings: []
-      isEmpty: 1
+      strings:
+      - ParticleOff
+      - Particle System
+      - StopEmitting
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 29
       debugIndex: 29
+      strings:
+      - Bg
+      - "\u80CC\u666F2"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 30
+      debugIndex: 30
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 31
+      debugIndex: 31
       strings:
       - Jump
       - '*StoryEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 30
-      debugIndex: 30
+    - rowIndex: 32
+      debugIndex: 32
       strings:
       - '*StoryB'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 31
-      debugIndex: 31
+    - rowIndex: 33
+      debugIndex: 33
       strings:
       - 
       - "\u963F\u5A77\u601D\u8003"
@@ -1318,8 +1362,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 32
-      debugIndex: 32
+    - rowIndex: 34
+      debugIndex: 34
       strings:
       - 
       - "\u963F\u5A77\u7787\u773C\u7B11"
@@ -1333,45 +1377,45 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 33
-      debugIndex: 33
+    - rowIndex: 35
+      debugIndex: 35
       strings:
       - FadeOut
       - '#8F4586'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 34
-      debugIndex: 34
+    - rowIndex: 36
+      debugIndex: 36
       strings:
       - FadeIn
       - black
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 35
-      debugIndex: 35
+    - rowIndex: 37
+      debugIndex: 37
       strings:
       - Jump
       - '*StoryEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 36
-      debugIndex: 36
+    - rowIndex: 38
+      debugIndex: 38
       strings: []
       isEmpty: 1
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 37
-      debugIndex: 37
+    - rowIndex: 39
+      debugIndex: 39
       strings:
       - '*StoryEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 38
-      debugIndex: 38
+    - rowIndex: 40
+      debugIndex: 40
       strings:
       - 
       - 
@@ -1385,8 +1429,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 39
-      debugIndex: 39
+    - rowIndex: 41
+      debugIndex: 41
       strings:
       - 
       - "\u963F\u5A77\u5410\u820C"
@@ -1400,20 +1444,20 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 40
-      debugIndex: 40
-      strings: []
-      isEmpty: 1
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 41
-      debugIndex: 41
-      strings: []
-      isEmpty: 1
-      isCommentOut: 0
-      debugInfo: 
     - rowIndex: 42
       debugIndex: 42
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 43
+      debugIndex: 43
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 44
+      debugIndex: 44
       strings:
       - EndScenario
       isEmpty: 0
@@ -1421,6 +1465,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Start
     type: 1
-    textLength: 679
+    textLength: 743
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}

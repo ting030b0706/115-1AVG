@@ -222,7 +222,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 
+      - .7
       - 
       - CG
       isEmpty: 0
@@ -230,7 +230,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Texture
     type: 1
-    textLength: 169
+    textLength: 171
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
@@ -242,9 +242,17 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u53F2\u840A\u59C6"
+      - Particle System
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Particle
     type: 1
-    textLength: 13
+    textLength: 31
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
