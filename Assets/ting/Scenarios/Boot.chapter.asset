@@ -48,7 +48,7 @@ MonoBehaviour:
       debugIndex: 1
       strings:
       - "\u963F\u5A77\u5410\u820C"
-      - "\u963F\u5A77"
+      - O706
       - "\u958B\u5FC3"
       - 
       - 
@@ -72,7 +72,7 @@ MonoBehaviour:
       debugIndex: 2
       strings:
       - "\u963F\u5A77\u601D\u8003"
-      - "\u963F\u5A77"
+      - O706
       - "\u601D\u8003"
       - 
       - 
@@ -96,7 +96,7 @@ MonoBehaviour:
       debugIndex: 3
       strings:
       - "\u963F\u5A77\u7787\u773C\u7B11"
-      - "\u963F\u5A77"
+      - O706
       - "\u7787\u773C\u7B11"
       - 
       - 
@@ -120,7 +120,7 @@ MonoBehaviour:
       debugIndex: 4
       strings:
       - "\u963F\u5A77\u72E9\u7375"
-      - "\u963F\u5A77"
+      - O706
       - "\u72E9\u7375"
       - 
       - 
@@ -140,9 +140,33 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - "\u98FC\u990A\u54E1"
+      - "\u98FC\u990A\u54E1"
+      - "\u6B63\u5E38"
+      - 
+      - 
+      - 
+      - 
+      - .3
+      - 
+      - "\u98FC\u990A\u54E1.PNG"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u6478\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Character
     type: 1
-    textLength: 269
+    textLength: 301
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
@@ -177,7 +201,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 
+      - .7
       - 
       - "\u80CC\u666F1.png"
       isEmpty: 0
@@ -230,7 +254,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Texture
     type: 1
-    textLength: 171
+    textLength: 173
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
