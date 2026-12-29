@@ -60,7 +60,7 @@ MonoBehaviour:
       debugIndex: 3
       strings:
       - Character
-      - "\u98FC\u990A\u54E1"
+      - "\u5BE6\u9A57\u54E1\u5F35\u5634"
       - 
       - 
       - 
@@ -104,7 +104,7 @@ MonoBehaviour:
       debugIndex: 7
       strings:
       - Character
-      - "\u98FC\u990A\u54E1"
+      - "\u5BE6\u9A57\u54E1\u5FAE\u7B11"
       - 
       - 
       - 
@@ -176,7 +176,7 @@ MonoBehaviour:
       debugIndex: 13
       strings:
       - Character
-      - "\u98FC\u990A\u54E1"
+      - "\u5BE6\u9A57\u54E1\u6C57"
       - 'time=0.5
 
         x=30
@@ -224,7 +224,7 @@ MonoBehaviour:
       debugIndex: 17
       strings:
       - Character
-      - "\u98FC\u990A\u54E1"
+      - "\u5BE6\u9A57\u54E1\u6C57"
       - 
       - 
       - 
@@ -628,7 +628,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Start
     type: 1
-    textLength: 1112
+    textLength: 1118
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
     entityIndexTbl: 
@@ -761,8 +761,8 @@ MonoBehaviour:
     - rowIndex: 5
       debugIndex: 5
       strings:
-      - "\u98FC\u990A\u54E1"
-      - "\u98FC\u990A\u54E1"
+      - "\u5BE6\u9A57\u54E1\u5F35\u5634"
+      - "\u4F60"
       - "\u6B63\u5E38"
       - 
       - 
@@ -770,7 +770,103 @@ MonoBehaviour:
       - 
       - .3
       - 
-      - "\u98FC\u990A\u54E1.PNG"
+      - "\u5BE6\u9A57\u54E1\u5F35\u5634.PNG"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u6478\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - "\u5BE6\u9A57\u54E1\u5FAE\u7B11"
+      - "\u4F60"
+      - "\u958B\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - .3
+      - 
+      - "\u5BE6\u9A57\u54E1\u5FAE\u7B11.PNG"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u6478\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - "\u5BE6\u9A57\u54E1\u5BB3\u6015"
+      - "\u4F60"
+      - "\u9A5A\u6050"
+      - 
+      - 
+      - 
+      - 
+      - .3
+      - 
+      - "\u5BE6\u9A57\u54E1\u5BB3\u6015.PNG"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u6478\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - "\u5BE6\u9A57\u54E1\u6B7B\u4EA1"
+      - "\u4F60"
+      - "\u6B7B\u4EA1"
+      - 
+      - 
+      - 
+      - 
+      - .3
+      - 
+      - "\u5BE6\u9A57\u54E1\u6B7B\u4EA1.PNG"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u6478\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 9
+      debugIndex: 9
+      strings:
+      - "\u5BE6\u9A57\u54E1\u6C57"
+      - "\u4F60"
+      - "\u64D4\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - .3
+      - 
+      - "\u5BE6\u9A57\u54E1\u6C57.PNG"
       - 
       - 
       - 
@@ -784,7 +880,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Character
     type: 1
-    textLength: 301
+    textLength: 405
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
@@ -834,7 +930,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 4
+      - .7
       - 
       - "\u80CC\u666F2.png"
       isEmpty: 0
@@ -849,7 +945,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 
+      - .3
       - 
       - "Event/\u5FC3\u81DF"
       isEmpty: 0
@@ -872,7 +968,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Texture
     type: 1
-    textLength: 173
+    textLength: 176
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
@@ -1289,7 +1385,7 @@ MonoBehaviour:
       debugIndex: 3
       strings:
       - Character
-      - "\u98FC\u990A\u54E1"
+      - "\u5BE6\u9A57\u54E1\u5F35\u5634"
       - 
       - 
       - 
@@ -1333,7 +1429,7 @@ MonoBehaviour:
       debugIndex: 7
       strings:
       - Character
-      - "\u98FC\u990A\u54E1"
+      - "\u5BE6\u9A57\u54E1\u5FAE\u7B11"
       - 
       - 
       - 
@@ -1405,7 +1501,7 @@ MonoBehaviour:
       debugIndex: 13
       strings:
       - Character
-      - "\u98FC\u990A\u54E1"
+      - "\u5BE6\u9A57\u54E1\u6C57"
       - 'time=0.5
 
         x=30
@@ -1453,7 +1549,7 @@ MonoBehaviour:
       debugIndex: 17
       strings:
       - Character
-      - "\u98FC\u990A\u54E1"
+      - "\u5BE6\u9A57\u54E1\u6C57"
       - 
       - 
       - 
@@ -2301,6 +2397,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Start
     type: 1
-    textLength: 1112
+    textLength: 1118
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
