@@ -321,20 +321,80 @@ MonoBehaviour:
     - rowIndex: 3
       debugIndex: 3
       strings:
+      - "\u80CC\u666F3"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - .7
+      - 
+      - "\u80CC\u666F3.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
       - Event01
       - Sprite
       - 
       - 
       - 
       - 
-      - .3
+      - .2
       - 
       - "Event/\u5FC3\u81DF"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 4
-      debugIndex: 4
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - Event02
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - .2
+      - 
+      - "Event/\u6587\u5B57\u5361"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - Event03
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - .2
+      - 
+      - "Event/\u5FC3\u96FB\u5716"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - Event04
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - .2
+      - 
+      - "Event/\u5206\u88C2\u9AD4"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
       strings:
       - CG01
       - Event
@@ -348,9 +408,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 9
+      debugIndex: 9
+      strings:
+      - CG03
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - .7
+      - 
+      - CG3-1
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 10
+      debugIndex: 10
+      strings:
+      - CG04
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - .7
+      - 
+      - CG3-2
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Texture
     type: 1
-    textLength: 176
+    textLength: 294
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
