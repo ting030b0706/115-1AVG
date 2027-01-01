@@ -5704,10 +5704,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.09676232
-    y: 0
-    width: 0.80647534
-    height: 1
+    x: 0
+    y: 0.00013826787
+    width: 1
+    height: 0.99972343
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -28212,10 +28212,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.09676232
-    y: 0
-    width: 0.80647534
-    height: 1
+    x: 0
+    y: 0.00013826787
+    width: 1
+    height: 0.99972343
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -31102,7 +31102,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   prevView: {fileID: 0}
-  bgm: {fileID: 0}
+  bgm: {fileID: 8300000, guid: e6bbc467eef63d04e9a7de93fe44f156, type: 3}
   introTime: 0
   fadeInTime: 0
   isStopBgmIfNoneBgm: 0

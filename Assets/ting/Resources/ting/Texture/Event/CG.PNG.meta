@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 8ef6d61b23ac5274280ebbe6d2272a18
+guid: 0810e84bef3e7428ca3c2e003b24306b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 9148343528721949144
-    second: CG_0
+      213: -8005388070089099871
+    second: IMG_2515_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,24 +96,11 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: Android
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: CG_0
+      name: IMG_2515_0
       rect:
         serializedVersion: 2
         x: 0
@@ -128,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8d127b828f175fe70800000000000000
-      internalID: 9148343528721949144
+      spriteID: 1a57031f6f527e090800000000000000
+      internalID: -8005388070089099871
       vertices: []
       indices: 
       edges: []
@@ -148,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      CG_0: 9148343528721949144
+      IMG_2515_0: -8005388070089099871
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

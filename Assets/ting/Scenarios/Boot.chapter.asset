@@ -396,6 +396,66 @@ MonoBehaviour:
     - rowIndex: 8
       debugIndex: 8
       strings:
+      - Event05
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - .2
+      - 
+      - "Event/\u7D00\u9304\u677F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 9
+      debugIndex: 9
+      strings:
+      - Event06
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - .2
+      - 
+      - "Event/\u6EF4\u7BA11"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 10
+      debugIndex: 10
+      strings:
+      - Event07
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - .2
+      - 
+      - "Event/\u6EF4\u7BA12"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 11
+      debugIndex: 11
+      strings:
+      - Event08
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - .4
+      - 
+      - "Event/\u9304\u97F3\u7B46"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 12
+      debugIndex: 12
+      strings:
       - CG01
       - Event
       - 
@@ -408,8 +468,23 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 9
-      debugIndex: 9
+    - rowIndex: 13
+      debugIndex: 13
+      strings:
+      - CG02
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - .7
+      - 
+      - CG4
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 14
+      debugIndex: 14
       strings:
       - CG03
       - Event
@@ -423,8 +498,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 10
-      debugIndex: 10
+    - rowIndex: 15
+      debugIndex: 15
       strings:
       - CG04
       - Event
@@ -438,9 +513,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 16
+      debugIndex: 16
+      strings:
+      - CG05
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - .7
+      - 
+      - CG5
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Texture
     type: 1
-    textLength: 294
+    textLength: 418
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
@@ -701,9 +791,29 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - bgm02
+      - bgm02
+      - Bgm
+      - bgm02.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - bgm03
+      - bgm03
+      - Bgm
+      - bgm03.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Sound
     type: 1
-    textLength: 59
+    textLength: 103
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
