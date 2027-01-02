@@ -64,7 +64,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "Icon/\u6478\u982D"
+      - "Icon/\u5410\u820C"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -88,7 +88,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "Icon/\u6478\u982D"
+      - "Icon/\u601D\u8003"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -112,7 +112,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "Icon/\u6478\u982D"
+      - "Icon/\u772F\u773C\u7B11"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -136,7 +136,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "Icon/\u6478\u982D"
+      - "Icon/\u72E9\u7375"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -160,7 +160,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "Icon/\u6478\u982D"
+      - "Icon/\u5F35\u5634"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -184,7 +184,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "Icon/\u6478\u982D"
+      - "Icon/\u5FAE\u7B11"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -208,7 +208,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "Icon/\u6478\u982D"
+      - "Icon/\u5BB3\u6015"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -216,7 +216,7 @@ MonoBehaviour:
       debugIndex: 8
       strings:
       - "\u5BE6\u9A57\u54E1\u6B7B\u4EA1"
-      - "\u4F60"
+      - "\u7121\u751F\u547D\u9AD4\u5F81"
       - "\u6B7B\u4EA1"
       - 
       - 
@@ -232,7 +232,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "Icon/\u6478\u982D"
+      - "Icon/\u6B7B\u4EA1"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -256,13 +256,13 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "Icon/\u6478\u982D"
+      - "Icon/\u6C57"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Character
     type: 1
-    textLength: 405
+    textLength: 409
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
@@ -336,6 +336,66 @@ MonoBehaviour:
     - rowIndex: 4
       debugIndex: 4
       strings:
+      - "\u80CC\u666F4"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - .7
+      - 
+      - "\u80CC\u666F4.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - "\u80CC\u666F5"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - .7
+      - 
+      - "\u80CC\u666F5.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - "\u80CC\u666F6"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - .7
+      - 
+      - "\u80CC\u666F6.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - "\u80CC\u666F7"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - .7
+      - 
+      - "\u80CC\u666F7.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
       - Event01
       - Sprite
       - 
@@ -348,8 +408,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 5
-      debugIndex: 5
+    - rowIndex: 9
+      debugIndex: 9
       strings:
       - Event02
       - Sprite
@@ -357,14 +417,14 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .2
+      - .4
       - 
       - "Event/\u6587\u5B57\u5361"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 6
-      debugIndex: 6
+    - rowIndex: 10
+      debugIndex: 10
       strings:
       - Event03
       - Sprite
@@ -372,14 +432,14 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .2
+      - .4
       - 
       - "Event/\u5FC3\u96FB\u5716"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 7
-      debugIndex: 7
+    - rowIndex: 11
+      debugIndex: 11
       strings:
       - Event04
       - Sprite
@@ -387,14 +447,14 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .2
+      - .4
       - 
       - "Event/\u5206\u88C2\u9AD4"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 8
-      debugIndex: 8
+    - rowIndex: 12
+      debugIndex: 12
       strings:
       - Event05
       - Sprite
@@ -402,14 +462,14 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .2
+      - .4
       - 
       - "Event/\u7D00\u9304\u677F"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 9
-      debugIndex: 9
+    - rowIndex: 13
+      debugIndex: 13
       strings:
       - Event06
       - Sprite
@@ -417,14 +477,14 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .2
+      - .4
       - 
       - "Event/\u6EF4\u7BA11"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 10
-      debugIndex: 10
+    - rowIndex: 14
+      debugIndex: 14
       strings:
       - Event07
       - Sprite
@@ -432,14 +492,14 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .2
+      - .4
       - 
       - "Event/\u6EF4\u7BA12"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 11
-      debugIndex: 11
+    - rowIndex: 15
+      debugIndex: 15
       strings:
       - Event08
       - Sprite
@@ -447,29 +507,14 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .4
+      - .5
       - 
       - "Event/\u9304\u97F3\u7B46"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 12
-      debugIndex: 12
-      strings:
-      - CG01
-      - Event
-      - 
-      - 
-      - 
-      - 
-      - .7
-      - 
-      - CG
-      isEmpty: 0
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 13
-      debugIndex: 13
+    - rowIndex: 16
+      debugIndex: 16
       strings:
       - CG02
       - Event
@@ -483,8 +528,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 14
-      debugIndex: 14
+    - rowIndex: 17
+      debugIndex: 17
       strings:
       - CG03
       - Event
@@ -498,8 +543,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 15
-      debugIndex: 15
+    - rowIndex: 18
+      debugIndex: 18
       strings:
       - CG04
       - Event
@@ -513,8 +558,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 16
-      debugIndex: 16
+    - rowIndex: 19
+      debugIndex: 19
       strings:
       - CG05
       - Event
@@ -530,7 +575,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Texture
     type: 1
-    textLength: 418
+    textLength: 461
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
@@ -811,9 +856,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - bgm04
+      - bgm03
+      - Bgm
+      - bgm04.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/ting/Scenarios/ting.xls:Sound
     type: 1
-    textLength: 103
+    textLength: 125
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 55a7454af0fc36c4bb785f7da8d3692c, type: 3}
   - rows:
